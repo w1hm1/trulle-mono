@@ -22,13 +22,15 @@ you actually read. Both ship in Regular, Bold, Italic and Bold Italic, use
 | Lowercase `i` `l` | Semi-tailed                                    | Serifed, asymmetric                             |
 | Lowercase `a`     | Double-storey, flat bottom                     | Double-storey, inward-hooked                    |
 | Weight (stem)     | 250 / 400                                      | 200 / 300                                       |
-| Width             | 590                                            | 630                                             |
-| Letter spacing    | Tight                                          | Airy                                            |
-| Italic angle      | 4.2°                                           | 3.9°                                            |
+| Width             | 630                                            | 630                                             |
+| Italic angle      | 3.9°                                           | 3.9°                                            |
 
 Both families share the same disambiguation priorities — a slashed zero, an
 unambiguous `1`, and `i` / `l` / `j` that never collapse into one another —
 but each solves them with letterforms that suit its own character.
+
+They also share the same 630-unit cell and the same sidebearing settings, so
+switching from one to the other keeps every line exactly the same length.
 
 The serifless italic in **Slab** is deliberate: against serifed uprights it
 gives comments and string literals a contrast you can see at a glance,
@@ -53,7 +55,7 @@ The pairs that matter: `il1I`, `0OD8B`, `rn` vs `m`, `cl` vs `d`.
 
 JavaScript, Rust, HTML and Clojure, with contextual ligatures active.
 
-<img src=".samples/02-code-cornered.png" width="533" alt="Code sample in Trulle Mono Cornered">
+<img src=".samples/02-code-cornered.png" width="558" alt="Code sample in Trulle Mono Cornered">
 
 ### LaTeX and mathematics — Slab
 
