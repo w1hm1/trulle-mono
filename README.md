@@ -21,9 +21,9 @@ you actually read. Both ship in Regular, Bold, Italic and Bold Italic, use
 | Serif strategy    | Serifs only where they disambiguate (`I`, `J`) | Serifs throughout, including `B C D S`          |
 | Lowercase `i` `l` | Semi-tailed                                    | Serifed, asymmetric                             |
 | Lowercase `a`     | Double-storey, flat bottom                     | Double-storey, inward-hooked                    |
-| Weight (stem)     | 250 / 400                                      | 200 / 300                                       |
+| Weight (stem)     | 350 / 600                                      | 400 / 600                                       |
 | Width             | 630                                            | 630                                             |
-| Italic angle      | 3.9°                                           | 3.9°                                            |
+| Italic angle      | 2.9°                                           | 2.9°                                            |
 
 Both families share the same disambiguation priorities — a slashed zero, an
 unambiguous `1`, and `i` / `l` / `j` that never collapse into one another —
